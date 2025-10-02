@@ -1,16 +1,16 @@
-## Hi there 👋
+# 💫 About Me:
+## 👋 Hey there! Welcome to my profile  <br><br>🌟 I'm an **Aspiring Data Analyst & Web Developer** passionate about exploring data, solving problems, and building creative digital solutions.  <br><br>---<br><br>### 🔹 About Me  <br>- 📊 Skilled in **Excel, SQL, and Power BI** for analytics  <br>- 🐍 Learning **Python** for data cleaning & automation  <br>- 💻 Exploring **Web Development** (HTML, CSS, JavaScript) to build interactive projects  <br>- 📈 Currently working on **Power BI dashboards** and beginner-friendly web projects  <br>- 🎯 Goal: Apply my skills in real-world datasets & collaborative projects  <br>- 🌱 Lifelong learner, always curious to improve and grow  <br><br>---<br><br>### 🛠️ Tech Stack  <br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  <br>![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)  <br>![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)  <br>![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)  <br>![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  <br>![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  <br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  <br><br>---<br><br>### 💡 Interests & Beyond Tech  <br>- 🎶 Listening to **music** (my daily dose of inspiration)  <br>- 🖌️ Love **drawing & journaling**  <br>- 🌏 Exploring new hobbies like **learning Korean** 🇰🇷  <br>- ✨ Creative soul who enjoys discovering new ways to express ideas  <br><br>---<br><br>⚡ **“Data tells a story, code builds the stage — I just help narrate and create it.”**  <br>
 
-<!--
-**Saumya-code01/Saumya-code01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/http://linkedin.com/in/saumya-lingwal-923966359) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lingwalparksamjim01@gmail.com, saumyaatwork01@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Saumya-code01&theme=nightowl&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Saumya-code01&theme=nightowl&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Saumya-code01&theme=nightowl&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=Saumya-code01&icon=0&color=1)](https://visitcount.itsvg.in)
